@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "app.vercel.qarzdor_psi.twa",
+        "sha256_cert_fingerprints": ["5B:50:5E:F2:69:8E:BD:DC:80:0B:3C:03:10:5F:81:2B:50:AA:C2:6D:24:F8:7B:D2:60:BF:BE:F5:FD:7B:47:33"]
+      }
+    }]
